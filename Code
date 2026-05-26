@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>She Can Foundation</title>
+
+  <style>
+
+    body{
+      margin:0;
+      font-family:Arial, sans-serif;
+      background:linear-gradient(to right, #fff0f6, #f3e8ff);
+      color:#333;
+      text-align:center;
+    }
+
+    header{
+      background:linear-gradient(to right, #ff4d8d, #9b5de5);
+      padding:20px;
+      color:white;
+      box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    h1{
+      margin:0;
+      font-size:42px;
+    }
+
+    .container{
+      padding:40px 20px;
+    }
+
+    h2{
+      color:#d63384;
+      font-size:36px;
+    }
+
+    p{
+      font-size:18px;
+      max-width:700px;
+      margin:auto;
+      line-height:1.7;
+    }
+
+    img{
+      width:320px;
+      max-width:90%;
+      border-radius:20px;
+      margin:25px 0;
+      box-shadow:0 6px 15px rgba(0,0,0,0.2);
+    }
+
+    button{
+      padding:12px 28px;
+      border:none;
+      background:linear-gradient(to right, #ff4d8d, #9b5de5);
+      color:white;
+      font-size:18px;
+      border-radius:30px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    button:hover{
+      transform:scale(1.05);
+    }
+
+    /* About Box */
+
+    .about-box{
+      background:white;
+      width:70%;
+      margin:40px auto;
+      padding:25px;
+      border-radius:20px;
+      box-shadow:0 6px 15px rgba(0,0,0,0.1);
+      border-top:6px solid #9b5de5;
+    }
+
+    .about-box h3{
+      color:#9b5de5;
+      font-size:30px;
+      margin-bottom:15px;
+    }
+
+    footer{
+      background:linear-gradient(to right, #ff4d8d, #9b5de5);
+      color:white;
+      padding:15px;
+      margin-top:40px;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>🌸 She Can Foundation</h1>
+    <p>Empowering Women & Inspiring Dreams</p>
+  </header>
+
+  <div class="container">
+
+    <h2>Every Woman Can Shine ✨</h2>
+
+    <p>
+      She Can Foundation supports women and girls by providing
+      opportunities, confidence, and guidance to achieve their dreams.
+    </p>
+
+    <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=1200&auto=format&fit=crop"
+         alt="Women Empowerment">
+
+    <br>
+
+    <button>💖 Join Us</button>
+
+    <!-- About Section -->
+
+    <div class="about-box">
+
+      <h3>About Us</h3>
+
+      <p>
+        She Can Foundation is a non-profit organization that encourages
+        women to grow with confidence, learn new skills, and create a
+        better future for themselves and society.
+      </p>
+
+    </div>
+
+  </div>
+
+  <footer>
+    © 2026 She Can Foundation
+  </footer>
+
+</body>
+</html>
